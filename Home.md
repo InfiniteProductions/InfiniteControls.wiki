@@ -20,3 +20,19 @@ why using _InfiniteControls_ in your game/tool ?
 Which are supported platforms ?
 
 Currently, it is developed under Windows (DX) with **MonoGame** 3.5.1 and as it doesn't use any platform specific features, AFAIK, it may be compatible with all **MonoGame** supported platforms, and even **XNA**'s ones, if used with it.
+
+Which features will be added "soon" / are planned ?
+
+* TBD
+
+Which are the features which will never be added ?
+
+* event driven communications,
+* full window full history buffer & scrollbar(s) + iconify/hide/close buttons,
+* and everything else which is not listed in the previous answer
+
+I don't like InfiniteControls, what else can I use to add UI to my game ?
+
+* NeoControl,
+* EmptyKeys,
+* your own framework/library
