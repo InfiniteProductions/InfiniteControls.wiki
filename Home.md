@@ -1,6 +1,22 @@
 # Infinite Controls
 ## a set of simple UI elements to controls your games
 
-Welcome to the InfiniteControls wiki!
+Welcome to the _InfiniteControls_ wiki!
 
 **WARNING:** these project is still early **WIP**, there is **no** documentation or tutorials yet and features are more likely to be **broken often** until a stable release is made, so expect some troubles if you wish to already work with it.
+
+### Quick questions & answers:
+
+why NOT using _InfiniteControls_ in your game/tool ?
+
+* it is not stable yet,
+* it is deeply limited (you can't get a window manager, in the Unix meaning, as opposite to others frameworks/libraries)
+
+why using _InfiniteControls_ in your game/tool ?
+
+* it is easy to use (not yet really),
+* + others benefits to come
+
+Which are supported platforms ?
+
+Currently, it is developed under Windows (DX) with **MonoGame** 3.5.1 and as it doesn't use any platform specific features, AFAIK, it may be compatible with all **MonoGame** supported platforms, and even **XNA**'s ones, if used with it.
