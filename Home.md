@@ -10,11 +10,13 @@ Welcome to the _InfiniteControls_ wiki!
 why NOT using _InfiniteControls_ in your game/tool ?
 
 * it is not stable yet,
-* it is deeply limited (you can't get a window manager, in the Unix meaning, as opposite to others frameworks/libraries)
+* it is deeply limited (you can't get a window manager, in the Unix meaning, as opposite to others frameworks/libraries) (note that is a design choice, **ALL** feature request going against this will be simply denied)
 
 why using _InfiniteControls_ in your game/tool ?
 
 * it is easy to use (not yet really),
+* absolutely **NO dependency**, you don't need either to add something to your project/game,
+* no damned XML crap used to configure the UI items,
 * + others benefits to come
 
 Which are supported platforms ?
