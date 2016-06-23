@@ -15,7 +15,7 @@ why NOT using _InfiniteControls_ in your game/tool ?
 why using _InfiniteControls_ in your game/tool ?
 
 * it is easy to use (not yet really),
-* absolutely **NO dependency**, you don't need either to add something to your project/game,
+* absolutely **NO dependency**, you don't need either to add something to your project/game (except the library itself),
 * no damned XML crap used to configure the UI items,
 * + others benefits to come
 
