@@ -30,7 +30,7 @@ Which features will be added "soon" / are planned ?
 Which are the features which will never be added ?
 
 * event driven communications,
-* full window full history buffer & scrollbar(s) + iconify/hide/close buttons,
+* full window with history buffer & scrollbar(s) + iconify/hide/close buttons,
 * and everything else which is not listed in the previous answer
 
 I don't like InfiniteControls, what else can I use to add UI to my game ?
