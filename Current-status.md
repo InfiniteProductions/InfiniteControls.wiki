@@ -2,15 +2,16 @@
 
 ### working (still need some work):
 * simple button
-* checkbox
+* check-box
 * timed button
 
 ### almost-working (missing feature, probably issues):
 * volume selector
 * circle collision
+* progress bar (horizontal only, one way)
 
 ### not working, TBD:
-* progress bar
+* more progress bar settings (vertical, text, up and down/increase and decrease, ...)
 * optimization
 * clean-up
 * documentation & tutorials
