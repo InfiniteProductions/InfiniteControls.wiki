@@ -1,4 +1,4 @@
-## Status of the project on 06/23/2016:
+## Status of the project on 07/08/2016:
 
 ### working (still need some work):
 * simple button
